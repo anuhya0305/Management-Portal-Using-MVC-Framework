@@ -1,0 +1,54 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+  <servlet>
+    <servlet-name>Sign Up Servlet</servlet-name>
+    <servlet-class>com.codegnan.app.mvcporject.servlet.SignUpServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Sign Up Servlet</servlet-name>
+    <url-pattern>/signup</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>SignInServlet</servlet-name>
+    <servlet-class>com.codegnan.app.mvcporject.servlet.SignInServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>SignInServlet</servlet-name>
+    <url-pattern>/signIn</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>DeleteUserServlet</servlet-name>
+    <servlet-class>com.codegnan.app.mvcporject.servlet.DeleteUserServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>DeleteUserServlet</servlet-name>
+    <url-pattern>/deleteuser</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ResetPasswordServlet</servlet-name>
+    <servlet-class>com.codegnan.app.mvcporject.servlet.ResetPasswordServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>ResetPasswordServlet</servlet-name>
+    <url-pattern>/forgotpassword</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>Users List Servlet</servlet-name>
+    <servlet-class>com.codegnan.app.mvcporject.servlet.UsersListServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Users List Servlet</servlet-name>
+    <url-pattern>/userslist</url-pattern>
+  </servlet-mapping>
+
+</web-app>
